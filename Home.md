@@ -1,0 +1,2 @@
+Welcome to the stock_analyser wiki!
+I will be documenting all changes to the Web app over time. Previous efforts have been made towards this project ranging from simple CRUD applications to a Python implementation of the Kalmann Filter for fundamental stock analysis (time-series analysis). The plan now is to combine this all together; with the goal of improving my abilities and gain a nice project at the end :)
